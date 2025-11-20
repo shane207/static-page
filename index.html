@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShanaelAngelyn's Profile</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+        
+        header {
+            background: linear-gradient(to right, #6a11cb 0%, #2575fc 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        
+        h1 {
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+        }
+        
+        .nickname {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        
+        section {
+            padding: 25px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        h2 {
+            color: #6a11cb;
+            margin-bottom: 15px;
+            font-size: 1.5rem;
+            border-left: 4px solid #6a11cb;
+            padding-left: 10px;
+        }
+        
+        .about p {
+            margin-bottom: 15px;
+            font-size: 1.1rem;
+        }
+        
+        .classes ul, .movies ol, .moods ul, .friends ul {
+            margin-left: 20px;
+        }
+        
+        .classes li, .movies li, .moods li, .friends li {
+            margin-bottom: 8px;
+            font-size: 1.1rem;
+        }
+        
+        .moods ul {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            list-style: none;
+            margin-left: 0;
+        }
+        
+        .moods li {
+            background-color: #f0f0f0;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-weight: 500;
+        }
+        
+        .friend-card {
+            background-color: #f9f9f9;
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            border-left: 3px solid #6a11cb;
+        }
+        
+        .friend-name {
+            font-weight: bold;
+            color: #6a11cb;
+            margin-bottom: 5px;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #777;
+            font-size: 0.9rem;
+        }
+        
+        @media (max-width: 600px) {
+            .container {
+                border-radius: 10px;
+            }
+            
+            header {
+                padding: 20px;
+            }
+            
+            h1 {
+                font-size: 1.8rem;
+            }
+            
+            section {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Shanael Angelyn Orodio</h1>
+            <p class="nickname">But you can call me Sha.Angel, or whatever you like</p>
+        </header>
+        
+        <section class="about">
+            <h2>About Me</h2>
+            <p>I may look grumpy but I'm actually very shy, and probably the most problematic person you'll ever meet, hehe.</p>
+        </section>
+        
+        <section class="classes">
+            <h2>My Classes This 1st Semester</h2>
+            <ul>
+                <li>IT204 - System Analysis and Design</li>
+                <li>IT214 - Web Development</li>
+                <li>IT213 - Database Management System 2</li>
+            </ul>
+        </section>
+        
+        <section class="movies">
+            <h2>My Favorite Movies</h2>
+            <p>I love watching k-drama if I have time to, such as:</p>
+            <ol>
+                <li>True Beauty</li>
+                <li>Business Proposal</li>
+                <li>Falling Into Your Smile</li>
+            </ol>
+        </section>
+        
+        <section class="moods">
+            <h2>My Moods</h2>
+            <ul>
+                <li>Anxiety</li>
+                <li>Fear</li>
+            </ul>
+        </section>
+        
+        <section class="friends">
+            <h2>Fun Facts About My Friends</h2>
+            <div class="friend-card">
+                <div class="friend-name">Jhasmin Qujano</div>
+                <p>She is the one I trust the most, even though she is always angry.</p>
+            </div>
+            <div class="friend-card">
+                <div class="friend-name">Agustin Garcia</div>
+                <p>My BEST friend forever lshs. The most playful and noisy person I have ever met.</p>
+            </div>
+        </section>
+        
+        <footer>
+            <p>Created with ❤️ | Personal Profile</p>
+        </footer>
+    </div>
+</body>
+</html>
